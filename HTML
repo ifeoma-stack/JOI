@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Jennifer Onwumere | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <i>Jennifer Onwumere</i>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <h3>Welcome to My Portfolio</h3>
+
+            <h1>
+                Hello, I'm
+                <span><i>Jennifer Onwumere</i></span>
+            </h1>
+
+            <p>
+                Passionate about technology, creativity,
+                innovation, and continuous learning.
+            </p>
+
+            <a href="#projects" class="btn">
+                Explore My Work
+            </a>
+
+        </div>
+
+        <!-- Professional Headshot -->
+        <div class="hero-image">
+
+            <div class="photo-frame">
+                <img
+                    id="profilePhoto"
+                    src="headshot.jpg"
+                    alt="Professional headshot of Jennifer Onwumere"
+                    onerror="this.style.display='none';
+                    document.getElementById('photoPlaceholder').style.display='flex';"
+                >
+
+                <div id="photoPlaceholder" class="placeholder">
+                    Add Your Headshot
+                </div>
+            </div>
+
+            <label for="photoUpload" class="upload-btn">
+                Upload Headshot
+            </label>
+
+            <input
+                type="file"
+                id="photoUpload"
+                accept="image/*"
+                hidden
+            >
+
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+
+        <h2>About Me</h2>
+
+        <p>
+            Hi! I'm Jennifer Onwumere, a motivated
+            professional with a passion for technology,
+            problem-solving, and personal development.
+
+            I enjoy learning new skills, building
+            meaningful projects, and exploring
+            innovative solutions.
+
+            Welcome to my digital space!
+        </p>
+
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+
+        <h2>My Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <h3>Portfolio Website</h3>
+                <p>
+                    A personal website showcasing
+                    my skills and professional journey.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Technology Projects</h3>
+                <p>
+                    Explore my technology projects,
+                    technical skills, and achievements.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Creative Projects</h3>
+                <p>
+                    A collection of creative ideas
+                    and innovative solutions.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+
+        <h2>Let's Connect</h2>
+
+        <p>
+            Interested in connecting or collaborating?
+            I would love to hear from you!
+        </p>
+
+        <a
+            href="mailto:youremail@example.com"
+            class="btn"
+        >
+            Contact Me
+        </a>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            &copy; <span id="year"></span>
+            Jennifer Onwumere. All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
